@@ -7,6 +7,8 @@ datePicker.TextColor = null; // the date stays red
 
 `TimePicker` goes back to its default color.
 
+Reported as https://github.com/dotnet/maui/issues/42476.
+
 ## Run it
 
 You need the .NET SDK 11.0.100 or a later 11.0.1xx.
